@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/experience-retrieval-mcp -->
 # experience-retrieval-mcp
 
 MCP server that retrieves engineering experience points harvested from
