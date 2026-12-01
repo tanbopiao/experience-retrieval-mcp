@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/experience-retrieval-mcp -->
 # experience-retrieval-mcp
 
+[![MCP server](https://glama.ai/mcp/servers/tanbopiao/experience-retrieval-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/experience-retrieval-mcp)
+
 MCP server that retrieves engineering experience points harvested from
 deep-reads of preserved open-source repositories (the "preservation line").
 
