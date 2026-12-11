@@ -53,3 +53,9 @@ Siblings: [tanze](https://github.com/tanbopiao/tanze) (deep research) · [pialuo
 
 <p align="center"><sub>Portal links auto-appended · append-only · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
