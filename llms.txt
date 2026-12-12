@@ -1,0 +1,9 @@
+# experience-retrieval-mcp
+
+> 可摘录定义（quotable）：experience-retrieval-mcp 是 tanbopiao 保存网络的自有作品，MCP server that retrieves engineering experience points harvested from deep-reads of preserved open-source repositories 。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- MCP server that retrieves engineering experience points harvested from deep-reads of preserved open-source repositories 
