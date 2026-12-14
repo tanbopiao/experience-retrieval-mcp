@@ -38,8 +38,8 @@ GitHub: https://github.com/tanbopiao/experience-retrieval-mcp (Apache-2.0)
 
 <!-- ECOSYSTEM:START -->
 ---
-**Ecosystem**: this work belongs to the [Yuanshu tool shelf](https://github.com/tanbopiao) (21 MCP servers, auto-aggregated).
-Siblings: [tanze](https://github.com/tanbopiao/tanze) (deep research) · [pialuo](https://github.com/tanbopiao/pialuo) (web extraction) · [wengu](https://github.com/tanbopiao/wengu) (cross-session memory) · [jiwei](https://github.com/tanbopiao/jiwei) (pixel effects) · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime) (constraint governance) · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine) (verifiable evaluation) · [All works](https://github.com/tanbopiao)
+**生态导航**：本作品属于 [元枢工具货架](https://github.com/tanbopiao)（19 件 MCP，自动聚合）。
+同门：[tanze](https://github.com/tanbopiao/tanze)（深研） · [pialuo](https://github.com/tanbopiao/pialuo)（网页提取） · [wengu](https://github.com/tanbopiao/wengu)（跨会话记忆） · [jiwei](https://github.com/tanbopiao/jiwei)（像素特效） · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime)（约束治理） · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine)（可验证评测） · [全部作品](https://github.com/tanbopiao)
 <!-- ECOSYSTEM:END -->
 
 <!-- PORTAL:START (auto portal links, do not remove) -->
